@@ -1,0 +1,380 @@
+{
+  "series": "Makanchu Adventures",
+  "season": 1,
+  "catchphrase": "Makanchu finds it! See you next adventure!",
+  "disclaimer": "STYLIZED CARTOON ONLY — NOT photorealistic, NOT real-human likeness, NOT deepfake, NOT live-action face clone.",
+  "episodes": [
+    {
+      "n": 1,
+      "slug": "the-missing-red-flower",
+      "title": "The Missing Red Flower",
+      "ytTitle": "Makanchu Adventures | The Missing Red Flower | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Look carefully; be kind to plants; don't give up",
+      "thumbText": "WHERE'S THE FLOWER?",
+      "hook": "Where did the red flower go?",
+      "problem": "one terracotta pot is empty / missing its bright red flower",
+      "beats": [
+        "shiny leaf under ledge",
+        "friendly bee by chains",
+        "smooth pebble behind pots"
+      ],
+      "helper": "cheerful garden bird",
+      "resolve": "finds flower by red pavers; gently replants; waters with a tiny can",
+      "master": "A gentle kids adventure: MAKANCHU notices one terracotta pot is missing its bright red flower. He searches the garden (ledge, chain fence, behind pots), finds tiny friendly discoveries (leaf, bee, pebble), follows a cheerful garden bird, finds the flower by the red pavers, gently replants it, waters with a tiny can, celebrates softly, outro catchphrase.",
+      "shots": [
+        "Hook — MAKANCHU by bushes/pots; empty pot; \"Where did the red flower go?\"",
+        "Setup walk — names pavers, bushes, pots, sky",
+        "Problem — empty pot; sad → curious",
+        "Search ledge — finds shiny leaf",
+        "Search fence — friendly bee flies away kindly",
+        "Search pots — finds smooth pebble",
+        "Bird helper — chirps toward red pavers",
+        "Discovery — flower by red pavers; two-hand gentle pickup",
+        "Resolve — replant + tiny watering",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "the-lost-sandal",
+      "title": "The Lost Sandal",
+      "ytTitle": "Makanchu Adventures | The Lost Sandal | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Slow down; ask for help; check where you walked",
+      "thumbText": "WHERE'S MY SANDAL?",
+      "hook": "Where did my sandal go?",
+      "problem": "one sandal missing after play near the bushes",
+      "beats": [
+        "retrace pavers carefully",
+        "dust print clue on ledge",
+        "butterfly appears by pots"
+      ],
+      "helper": "butterfly",
+      "resolve": "sandal resting by a terracotta pot; puts it on carefully",
+      "master": "MAKANCHU hops on one sandal after play near the bushes. He retraces his path: pavers → ledge → flower pots → chain posts. Finds clues (sandal-shaped mark in dust, a sock print). A butterfly leads him to the sandal resting by a terracotta pot. He puts it on carefully, stands tall, smiles. Soft lesson: take your time. Outro catchphrase.",
+      "shots": [
+        "Hook — MAKANCHU notices one foot has only a sock",
+        "Setup — sunny garden play, then hop-hop walk",
+        "Problem — \"Where did my sandal go?\"",
+        "Retrace pavers — looks carefully at ground",
+        "Check ledge — finds dust print clue",
+        "Check pots — butterfly appears",
+        "Follow butterfly along red paver line",
+        "Discovery — sandal by terracotta pot",
+        "Resolve — puts sandal on, takes two careful steps",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "cloud-friends",
+      "title": "Cloud Friends",
+      "ytTitle": "Makanchu Adventures | Cloud Friends | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Imagination + noticing the sky; clouds change shape",
+      "thumbText": "LOOK UP!",
+      "hook": "Cloud friends!",
+      "problem": "watching clouds change on a picnic blanket",
+      "beats": [
+        "cloud bunny recognition",
+        "cloud boat pretend sail",
+        "cloud smile back"
+      ],
+      "helper": "tiny paper/leaf kite",
+      "resolve": "waves goodbye to each shape; greets the next; kite settles safely",
+      "master": "MAKANCHU lies on a picnic blanket on the pavers and watches clouds. He spots shapes: bunny, boat, big smile. Wind slowly changes them. He \"waves goodbye\" to each shape and greets the next. A tiny paper kite (or leaf kite) lifts briefly then settles safely. Lesson: things can change and still be wonderful. Outro catchphrase.",
+      "shots": [
+        "Hook — MAKANCHU points up: \"Cloud friends!\"",
+        "Blanket setup — cozy garden picnic feel",
+        "Cloud bunny — delighted recognition",
+        "Cloud boat — gentle \"sail\" pretend",
+        "Cloud smile — he smiles back",
+        "Wind shift — shapes slowly morph (calm, not scary)",
+        "Leaf-kite moment — floats then lands safely near him",
+        "Quiet wonder beat — soft music swell",
+        "Stand and stretch — happy ending energy",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "the-kind-watering-can",
+      "title": "The Kind Watering Can",
+      "ytTitle": "Makanchu Adventures | The Kind Watering Can | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Take turns; share; plants need care",
+      "thumbText": "WATER THE FLOWERS!",
+      "hook": "The flowers look thirsty!",
+      "problem": "garden flowers look thirsty on a warm day",
+      "beats": [
+        "find watering can",
+        "invite toy friend with second can",
+        "water pots taking turns"
+      ],
+      "helper": "toy friend (stuffed bear / garden puppet)",
+      "resolve": "save forgotten pot by chain fence together; flower perks up",
+      "master": "On a warm day, garden flowers look thirsty. MAKANCHU finds a small watering can. A second little can appears for a toy friend (stuffed bear or garden puppet — cute, not scary). They take turns watering each pot along the path. One pot was almost forgotten near the chain fence; they save it together. Lesson: kindness is sharing and remembering friends (and plants). Outro catchphrase.",
+      "shots": [
+        "Hook — droopy flower; MAKANCHU concerned",
+        "Find watering can — excited gentle smile",
+        "Invite toy friend — second can",
+        "Water pot 1 — careful pour, no splash chaos",
+        "Water pot 2 — take turns",
+        "Water pot 3 — humming / soft song energy",
+        "Forgot pot by fence — \"Oh!\" moment",
+        "Team water — flower perks up brightly",
+        "High-five / hug toy friend",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "button-trouble",
+      "title": "Button Trouble",
+      "ytTitle": "Makanchu Adventures | Button Trouble | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Patience; try again; ask for help when stuck",
+      "thumbText": "BUTTON TROUBLE!",
+      "hook": "This button won't go in!",
+      "problem": "one tricky shirt button won't fasten",
+      "beats": [
+        "first try slips with gentle laugh",
+        "second try slower fingers",
+        "sit on ledge and focus"
+      ],
+      "helper": "garden bird cheers",
+      "resolve": "button succeeds; tiny celebration dance",
+      "master": "MAKANCHU's striped shirt has one tricky button. He tries, giggles when it slips, tries again slowly. He sits on the white ledge, focuses, gets it halfway, then succeeds. Tiny celebration dance (soft, cute). Optional helper: garden bird \"cheers.\" Lesson: practice makes it easier. Outro catchphrase.",
+      "shots": [
+        "Hook — button undone; determined face",
+        "First try — slip, gentle laugh",
+        "Second try — slower fingers",
+        "Sit on ledge — calm focus",
+        "Close-up stylized hands (keep clean anatomy)",
+        "Almost… then success click",
+        "Smile to camera — proud soft pride",
+        "Tiny celebration steps on pavers",
+        "Bird cheer on post",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "night-garden-lights",
+      "title": "Night Garden Lights",
+      "ytTitle": "Makanchu Adventures | Night Garden Lights | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Soft bedtime wind-down; dark can be calm and safe",
+      "thumbText": "GARDEN LIGHTS!",
+      "hook": "The garden is getting sleepy",
+      "problem": "day turns to soft dusk; time to go home gently",
+      "beats": [
+        "golden hour walk",
+        "first firefly wonder",
+        "more gentle lights along path"
+      ],
+      "helper": "friendly fireflies (glowing dots)",
+      "resolve": "follows glowing red paver path toward home light; goodnight to garden",
+      "master": "MAKANCHU stays in the garden as day turns to soft dusk. Fireflies (friendly glowing dots) appear. He follows a safe glowing path along the red pavers back toward home light. No monsters, no jumps. He says goodnight to bushes, pots, bird. Lesson: evenings can feel cozy. Outro catchphrase whispered softly.",
+      "shots": [
+        "Hook — sky turning soft peach; \"The garden is getting sleepy\"",
+        "Golden hour walk",
+        "First firefly — wonder",
+        "More gentle lights along path",
+        "Goodnight bushes",
+        "Goodnight flower pots",
+        "Goodnight bird on post",
+        "Walk the glowing red paver line",
+        "Warm doorway / home light ahead",
+        "Outro — soft wave + quiet catchphrase"
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "the-big-puddle",
+      "title": "The Big Puddle",
+      "ytTitle": "Makanchu Adventures | The Big Puddle | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Weather changes; splash safely; dry off / care for clothes",
+      "thumbText": "BIG PUDDLE!",
+      "hook": "Look at the shiny puddle!",
+      "problem": "after-rain puddle on grey pavers invites careful play",
+      "beats": [
+        "toe test giggle",
+        "tiny safe stomps",
+        "wobble then hold ledge"
+      ],
+      "helper": "ledge for balance / dry towel spot",
+      "resolve": "pats sandals dry; walks carefully; sun brightens",
+      "master": "After rain, MAKANCHU finds a shiny puddle on the grey pavers. He tests with a toe, then tiny safe stomps, laughs. He almost slips, slows down, holds the ledge for balance. He finds a dry towel spot on the ledge and pats sandals dry. Lesson: fun + careful. Outro catchphrase.",
+      "shots": [
+        "Hook — sparkly puddle reflection of sky",
+        "Toe test — giggle",
+        "Tiny stomp — splash (gentle)",
+        "Bigger stomp — still safe, joyful",
+        "Wobble moment — slows down, holds ledge",
+        "Look at wet sandals — oh!",
+        "Dry on ledge towel",
+        "Walk carefully around puddle edge",
+        "Sun comes brighter — puddle shrinks a bit",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "counting-pots",
+      "title": "Counting Pots",
+      "ytTitle": "Makanchu Adventures | Counting Pots | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Counting 1–10; one-to-one pointing",
+      "thumbText": "COUNT THE POTS!",
+      "hook": "Let's count the pots!",
+      "problem": "one pot is hiding — need to find all ten",
+      "beats": [
+        "count pots 1–4",
+        "count pots 5–8",
+        "pot 9 — where is 10?"
+      ],
+      "helper": "search behind round bushes",
+      "resolve": "discover pot 10; cheer \"Ten pots!\" + leaf flag",
+      "master": "MAKANCHU wants to count every terracotta pot in the garden path. He points and counts aloud from 1 to 10 with narrator support. One pot is hiding behind bushes — he finds it to complete the count. Mini celebration: \"Ten pots!\" He places a tiny leaf \"number flag\" near pot 10. Lesson: counting is a treasure hunt. Outro catchphrase.",
+      "shots": [
+        "Hook — \"Let's count the pots!\"",
+        "Pots 1–2",
+        "Pots 3–4",
+        "Pots 5–6",
+        "Pots 7–8",
+        "Pot 9 — where is 10?",
+        "Search behind round bushes",
+        "Discover pot 10",
+        "Cheer \"Ten pots!\" + leaf flag",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "color-hunt",
+      "title": "Color Hunt",
+      "ytTitle": "Makanchu Adventures | Color Hunt | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Colors (red, green, blue, yellow, brown)",
+      "thumbText": "COLOR HUNT!",
+      "hook": "Color hunt starts now!",
+      "problem": "find each color in the garden",
+      "beats": [
+        "find RED flower and GREEN bushes",
+        "find BROWN sandal/soil and YELLOW butterfly",
+        "find BLUE bird/sky"
+      ],
+      "helper": "color parade recap",
+      "resolve": "quick color parade; proud smile",
+      "master": "MAKANCHU plays a color hunt. Red = flower. Green = bushes. Brown = sandals / soil edge. Yellow = tiny butterfly or sunny patch. Blue = a blue bird / blue sky cue. Each find gets a happy point-and-name beat. Ends with a quick color parade recap. Outro catchphrase.",
+      "shots": [
+        "Hook — \"Color hunt starts now!\"",
+        "Find RED flower",
+        "Find GREEN bushes",
+        "Find BROWN (sandal / soil)",
+        "Find YELLOW (butterfly / sun patch)",
+        "Find BLUE (bird / sky)",
+        "Mix-up joke — almost picks wrong color, then corrects kindly",
+        "Color parade recap pointing each",
+        "Proud smile to camera",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 10,
+      "slug": "new-friend-on-the-path",
+      "title": "New Friend on the Path",
+      "ytTitle": "Makanchu Adventures | New Friend on the Path | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Greeting; sharing; friendship manners",
+      "thumbText": "NEW FRIEND!",
+      "hook": "Who's that on the path?",
+      "problem": "shy first meeting with Pip the garden puppy",
+      "beats": [
+        "shy hello wave",
+        "share shade under trees",
+        "soft ball take-turns"
+      ],
+      "helper": "Pip the tiny garden puppy",
+      "resolve": "shows calm path around fence; walk together; gentle goodbye",
+      "master": "MAKANCHU meets Pip the tiny garden puppy on the pavers. First he feels shy, then waves. They share a shade spot under trees, roll a soft ball gently, take turns. When Pip looks nervous at the chain fence, MAKANCHU shows a calm path around it. Lesson: friends help friends feel safe. Outro catchphrase with both waving.",
+      "shots": [
+        "Hook — Pip appears at path edge",
+        "Shy hello — small wave",
+        "Name exchange — \"Makanchu\" / \"Pip\"",
+        "Share shade",
+        "Soft ball roll take-turns",
+        "Pip nervous at fence",
+        "MAKANCHU shows calm alternate path",
+        "Walk together along red pavers",
+        "Hug / gentle goodbye for now",
+        "Outro — both wave + catchphrase"
+      ]
+    },
+    {
+      "n": 11,
+      "slug": "picnic-surprise",
+      "title": "Picnic Surprise",
+      "ytTitle": "Makanchu Adventures | Picnic Surprise | Kids Story",
+      "length": "8–10 min",
+      "lesson": "Planning; packing; gratitude",
+      "thumbText": "PICNIC TIME!",
+      "hook": "Time to pack a picnic!",
+      "problem": "napkin goes missing after packing",
+      "beats": [
+        "pack fruit and water",
+        "napkin slips away",
+        "walk to picnic spot"
+      ],
+      "helper": "Pip optional cameo",
+      "resolve": "find napkin under basket flap; picnic; thank the garden",
+      "master": "MAKANCHU packs a tiny picnic: napkin, banana, berries, water bottle. Walks to a sunny blanket spot near the bushes. One item is missing (napkin). Mini search, finds it under basket flap. Picnic with Pip (optional cameo). Says thank you to the garden. Outro catchphrase.",
+      "shots": [
+        "Hook — empty basket → packing time",
+        "Pack fruit",
+        "Pack water",
+        "Pack napkin — oops, slips away",
+        "Walk to picnic spot",
+        "Notice missing napkin",
+        "Search / find under flap",
+        "Picnic enjoy moment",
+        "Thank-you to garden",
+        "Outro — wave + catchphrase"
+      ]
+    },
+    {
+      "n": 12,
+      "slug": "the-treasure-map",
+      "title": "The Treasure Map",
+      "ytTitle": "Makanchu Adventures | The Treasure Map | Kids Story | Season 1 Finale",
+      "length": "10–12 min",
+      "lesson": "Remembering favorite places; courage in small steps; series recap",
+      "thumbText": "TREASURE MAP!",
+      "hook": "A crayon map of our garden!",
+      "problem": "follow the map to the X treasure",
+      "beats": [
+        "map stop: flower pots",
+        "map stop: white ledge + dry puddle stone",
+        "map stop: Pip's shade tree"
+      ],
+      "helper": "Pip + bird cameo",
+      "resolve": "open small safe box; golden paper star + kind note; season thank-you wave",
+      "master": "MAKANCHU finds a simple crayon map of his garden: X marks a \"treasure.\" He follows map stops that recap the season — flower pots (Ep1), ledge (Ep5 energy), puddle stone (dry now), Pip's shade tree, red paver line. Treasure is a small box with a golden paper star and a note: \"You are a great finder.\" He pins the star on his shirt pocket area carefully. Emotional soft finale, then season thank-you wave. Outro catchphrase + \"Season 1 complete!\" energy (still gentle).",
+      "shots": [
+        "Hook — unfolds crayon map",
+        "Map stop: flower pots",
+        "Map stop: white ledge",
+        "Map stop: dry puddle stone",
+        "Map stop: Pip's tree (Pip cameo)",
+        "Follow red paver line to X",
+        "Dig/open small safe box (no dirt mess extreme)",
+        "Golden paper star + kind note",
+        "Star moment — proud gentle tears-smile (optional soft)",
+        "Finale wave with Pip + bird + catchphrase"
+      ]
+    }
+  ]
+}

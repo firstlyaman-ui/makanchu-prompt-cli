@@ -1,0 +1,43 @@
+{
+  "name": "makanchu-prompt-cli",
+  "version": "1.0.0",
+  "description": "CLI that prints Makanchu Adventures universal trending master prompts and Season 1 episode/shot prompts for AI video tools. Stylized cartoon only — never photoreal or deepfake.",
+  "bin": {
+    "makanchu": "./bin/makanchu.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/makanchu.js",
+    "makanchu": "node bin/makanchu.js"
+  },
+  "keywords": [
+    "makanchu",
+    "kids",
+    "youtube",
+    "prompts",
+    "cli",
+    "ai-video",
+    "preschool"
+  ],
+  "author": "Shubham Kedia <shubhamkedia25@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/firstlyaman-ui/makanchu-prompt-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/firstlyaman-ui/makanchu-prompt-cli/issues"
+  },
+  "homepage": "https://github.com/firstlyaman-ui/makanchu-prompt-cli#readme",
+  "files": [
+    "bin/",
+    "src/",
+    "data/",
+    "prompts/",
+    "LICENSE",
+    "README.md"
+  ]
+}
