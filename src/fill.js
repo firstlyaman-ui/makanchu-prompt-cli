@@ -1,5 +1,34 @@
 /** Fill the trending story-engine template from CLI flags. */
 
+// ANSI / VT escape sequences: CSI (ESC [ ... or 0x9B ...), OSC (ESC ] ... BEL/ST),
+// DCS/SOS/PM/APC strings, and simple two/three-byte ESC sequences.
+const ANSI_SEQUENCE =
+  /(?:\u001B\[|\u009B)[0-?]*[ -/]*[@-~]|(?:\u001B\]|\u009D)[^\u0007\u001B\u009C]*(?:\u0007|\u001B\\|\u009C)?|\u001B[PX^_][^\u001B\u009C]*(?:\u001B\\|\u009C)?|\u001B[ -/]*[0-~]/g;
+
+// Non-printable control characters (C0, DEL, C1), excluding tab (\t) and newline (\n).
+const CONTROL_CHARS = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F]/g;
+
+/**
+ * Strip ANSI escape sequences and non-printable control characters from
+ * user-provided text so it cannot manipulate the terminal. Normal newlines
+ * and tabs are preserved. Non-string values are returned unchanged.
+ */
+export function sanitizeSlot(value) {
+  if (typeof value !== "string") return value;
+  return value
+    .replace(/\r\n?/g, "\n")
+    .replace(ANSI_SEQUENCE, "")
+    .replace(CONTROL_CHARS, "");
+}
+
+function sanitizeSlots(slots) {
+  const clean = {};
+  for (const [key, value] of Object.entries(slots ?? {})) {
+    clean[key] = sanitizeSlot(value);
+  }
+  return clean;
+}
+
 export function fillMasterPrompt(slots) {
   const {
     title = "{{EPISODE_TITLE}}",
@@ -12,7 +41,7 @@ export function fillMasterPrompt(slots) {
     resolve = "{{RESOLVE}}",
     lesson = "{{LESSON}}",
     thumb = "{{THUMB_TEXT}}",
-  } = slots;
+  } = sanitizeSlots(slots);
 
   const engine = `**Episode title:** ${title}
 **Hook question (first 3 seconds):** ${hook}
@@ -46,7 +75,7 @@ export function fillShotList(slots) {
     beat2 = "{{BEAT_2}}",
     beat3 = "{{BEAT_3}}",
     helper = "{{HELPER}}",
-  } = slots;
+  } = sanitizeSlots(slots);
 
   return [
     "1. **Hook (0:00–0:15)** — Close-medium MAKANCHU; show the problem instantly; curious eyes to camera.",

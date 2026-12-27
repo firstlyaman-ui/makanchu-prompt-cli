@@ -4,6 +4,7 @@
  * Stylized cartoon only. Never photoreal / deepfake.
  */
 
+import { parseArgs as parseArgsStrict } from "node:util";
 import { GLOBAL_STYLE_LOCK, NEGATIVE_PROMPT, REFERENCE_PHOTO_RULE, DISCLAIMER } from "./style.js";
 import { fillMasterPrompt, fillShotList } from "./fill.js";
 import { getEpisode, loadSeason1 } from "./episodes.js";
@@ -51,28 +52,82 @@ EXAMPLES
 `;
 }
 
-function parseArgs(argv) {
-  const args = argv.slice(2);
-  const cmd = (args[0] || "help").toLowerCase();
-  const flags = {};
-  const positionals = [];
+const OPTIONS = {
+  help: { type: "boolean", short: "h" },
+  version: { type: "boolean", short: "v" },
+  episode: { type: "string" },
+  n: { type: "string" },
+  title: { type: "string" },
+  hook: { type: "string" },
+  problem: { type: "string" },
+  beat1: { type: "string" },
+  beat2: { type: "string" },
+  beat3: { type: "string" },
+  helper: { type: "string" },
+  resolve: { type: "string" },
+  lesson: { type: "string" },
+  thumb: { type: "string" },
+  "with-shots": { type: "boolean" },
+};
 
-  for (let i = 1; i < args.length; i++) {
-    const a = args[i];
-    if (a.startsWith("--")) {
-      const key = a.slice(2);
-      const next = args[i + 1];
-      if (next !== undefined && !next.startsWith("--")) {
-        flags[key] = next;
-        i++;
-      } else {
-        flags[key] = true;
-      }
-    } else {
-      positionals.push(a);
+// Flags each command accepts (besides --help/--version, which are always allowed).
+const COMMAND_FLAGS = {
+  style: [],
+  episode: ["episode", "n"],
+  ep: ["episode", "n"],
+  shots: ["episode", "n"],
+  shot: ["episode", "n"],
+  fill: ["title", "hook", "problem", "beat1", "beat2", "beat3", "helper", "resolve", "lesson", "thumb", "with-shots"],
+  list: [],
+  episodes: [],
+  help: [],
+  version: [],
+};
+
+// Commands that take at most one positional argument (the episode number).
+const ONE_POSITIONAL = new Set(["episode", "ep", "shots", "shot"]);
+
+function parseArgs(argv) {
+  let values;
+  let positionals;
+  try {
+    ({ values, positionals } = parseArgsStrict({ args: argv.slice(2),
+      options: OPTIONS,
+      strict: true,
+      allowPositionals: true,
+    }));
+  } catch (err) {
+    // Unknown flags, missing values, or a value given to a boolean flag.
+    throw new Error(`${err.message}\nRun "makanchu --help" for usage.`);
+  }
+
+  let cmd;
+  let rest;
+  if (positionals.length === 0) {
+    cmd = values.version ? "version" : "help";
+    rest = [];
+  } else {
+    cmd = positionals[0].toLowerCase();
+    rest = positionals.slice(1);
+  }
+
+  const allowed = COMMAND_FLAGS[cmd];
+  if (allowed) {
+    const bad = Object.keys(values).filter(
+      (k) => k !== "help" && k !== "version" && !allowed.includes(k),
+    );
+    if (bad.length) {
+      throw new Error(
+        `Option${bad.length > 1 ? "s" : ""} ${bad.map((k) => `--${k}`).join(", ")} not valid for "${cmd}".\nRun "makanchu --help" for usage.`,
+      );
+    }
+    const maxPos = ONE_POSITIONAL.has(cmd) ? 1 : 0;
+    if (rest.length > maxPos) {
+      throw new Error(`Unexpected argument${rest.length - maxPos > 1 ? "s" : ""} for "${cmd}": ${rest.slice(maxPos).join(" ")}`);
     }
   }
-  return { cmd, flags, positionals };
+
+  return { cmd, flags: values, positionals: rest };
 }
 
 function printStyle() {
@@ -197,9 +252,14 @@ function printList() {
 }
 
 function main() {
-  const { cmd, flags, positionals } = parseArgs(process.argv);
-
   try {
+    const { cmd, flags, positionals } = parseArgs(process.argv);
+
+    if (flags.help && cmd !== "help") {
+      console.log(usage());
+      return;
+    }
+
     switch (cmd) {
       case "style":
         printStyle();

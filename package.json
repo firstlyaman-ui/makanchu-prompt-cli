@@ -1,6 +1,7 @@
 {
   "name": "makanchu-prompt-cli",
   "version": "1.0.0",
+  "private": true,
   "description": "CLI that prints Makanchu Adventures universal trending master prompts and Season 1 episode/shot prompts for AI video tools. Stylized cartoon only — never photoreal or deepfake.",
   "bin": {
     "makanchu": "./bin/makanchu.js"
@@ -11,7 +12,8 @@
   },
   "scripts": {
     "start": "node bin/makanchu.js",
-    "makanchu": "node bin/makanchu.js"
+    "makanchu": "node bin/makanchu.js",
+    "test": "node --test"
   },
   "keywords": [
     "makanchu",
