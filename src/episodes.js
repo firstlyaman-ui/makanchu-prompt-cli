@@ -14,12 +14,22 @@ export function loadSeason1() {
   return _cache;
 }
 
+/** True only for a clean decimal integer string/number from 1 to 12 (no signs, spaces, leading zeros, exponents, or hex). */
+export function isValidEpisodeNumber(n) {
+  if (typeof n === "number") return Number.isInteger(n) && n >= 1 && n <= 12;
+  return typeof n === "string" && /^(?:[1-9]|1[0-2])$/.test(n);
+}
+
 export function getEpisode(n) {
   const data = loadSeason1();
-  const ep = data.episodes.find((e) => e.n === Number(n));
+  const ep = isValidEpisodeNumber(n)
+    ? data.episodes.find((e) => e.n === Number(n))
+    : undefined;
   if (!ep) {
     const list = data.episodes.map((e) => `  ${e.n}. ${e.title}`).join("\n");
-    throw new Error(`Episode ${n} not found. Season 1 has episodes 1–12:\n${list}`);
+    // Don't echo control characters from user input back to the terminal.
+    const shown = String(n).replace(/[\u0000-\u001f\u007f-\u009f]/g, "?").slice(0, 40);
+    throw new Error(`Invalid episode "${shown}". Use a whole number from 1 to 12. Season 1 has episodes 1–12:\n${list}`);
   }
   return { data, ep };
 }
